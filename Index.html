@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>English Vibes - Learn English Easy & Free</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #121212;
+    color: #eee;
+    margin: 0; padding: 0;
+    display: flex; flex-direction: column; align-items: center;
+  }
+  header {
+    background: #222;
+    width: 100%;
+    padding: 1.5rem;
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #ff6f91;
+  }
+  main {
+    max-width: 700px;
+    padding: 1rem;
+  }
+  section {
+    margin-bottom: 2rem;
+    background: #1e1e1e;
+    padding: 1rem;
+    border-radius: 10px;
+  }
+  h2 {
+    color: #ff6f91;
+  }
+  button {
+    background: #ff6f91;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 0.5rem;
+  }
+  button:hover {
+    background: #ff4669;
+  }
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+  li {
+    margin: 0.3rem 0;
+  }
+  footer {
+    margin-top: auto;
+    background: #222;
+    width: 100%;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+    color: #999;
+  }
+  audio {
+    width: 100%;
+    margin-top: 1rem;
+  }
+</style>
+</head>
+<body>
+
+<header>English Vibes</header>
+
+<main>
+  <section>
+    <h2>Welcome to English Vibes 🎉</h2>
+    <p>Learn English without pain, just vibes. Quick lessons, slang, quizzes & more — 100% free.</p>
+  </section>
+
+  <section>
+    <h2>Quick Vocab Quiz</h2>
+    <p>Match the English word with the French meaning. Click the button to check answers!</p>
+    <ul id="vocab-list">
+      <li>1. Awesome = <b>?</b></li>
+      <li>2. Chill = <b>?</b></li>
+      <li>3. Hang out = <b>?</b></li>
+      <li>4. Slay = <b>?</b></li>
+      <li>5. Ghost = <b>?</b></li>
+    </ul>
+    <button onclick="showAnswers()">Show Answers</button>
+  </section>
+
+  <section>
+    <h2>Gen Z Slang & Culture</h2>
+    <ul>
+      <li><b>Slay</b>: Briller, assurer grave</li>
+      <li><b>Ghost</b>: Disparaître sans prévenir</li>
+      <li><b>Flex</b>: Se la raconter, montrer</li>
+      <li><b>Tea</b>: Potin, secret</li>
+      <li><b>Cap / No Cap</b>: Mensonge / Pas de mensonge</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Mini Playlist to Train Your Ear 🎧</h2>
+    <audio controls>
+      <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg" />
+      Your browser does not support the audio element.
+    </audio>
+  </section>
+</main>
+
+<footer>
+  Made with ❤️ by Ma Cheche’s vibe squad | <a href="https://www.duolingo.com" target="_blank" style="color:#ff6f91;">Duolingo</a> & <a href="https://www.bbc.co.uk/learningenglish" target="_blank" style="color:#ff6f91;">BBC Learning English</a>
+</footer>
+
+<script>
+  function showAnswers() {
+    const answers = [
+      'Génial',
+      'Détendu',
+      'Traîner (avec des potes)',
+      'Assurer, briller',
+      'Disparaître sans prévenir',
+    ];
+    const listItems = document.querySelectorAll('#vocab-list li');
+    listItems.forEach((li, i) => {
+      li.innerHTML = `${i+1}. ${li.textContent.split('=')[0].trim()}= <b>${answers[i]}</b>`;
+    });
+  }
+</script>
+
+</body>
+</html>
